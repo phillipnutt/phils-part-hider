@@ -49,8 +49,9 @@ as not installed, forgotten or brought back by **Unhide all** there.
 
 MSBuild on `PhilsPartHider.csproj`. It expects KSP at the default Steam
 location; pass `/p:KspDir="..."` for another install, or `/p:InstallToGame=false`
-to build without copying into the game. The toolbar icon is drawn by
-`Tools/Draw-Icon.ps1`; everything else in the window is drawn in code.
+to build without copying into the game. The toolbar icon's source is
+`Tools/icon.svg`, exported at 38 x 38 to `GameData/PhilsPartHider/Textures/icon.png`;
+everything in the window is drawn in code.
 
 ## License
 

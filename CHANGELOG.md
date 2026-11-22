@@ -21,6 +21,8 @@ Fixes:
 
 Also:
 
+- New toolbar icon in the shared look of Phil's mods: a small white
+  rocket-shaped "P" in the corner, with the orange crossed-out eye.
 - Simpler code inside, no change in what the mod does. Several things were
   each decided in more than one place; now each has one rule: when the parts
   list catches up with the hidden list, when the window redraws, which hidden
